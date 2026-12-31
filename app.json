@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
-  "url": "soundbar-0.6.apk",
-  "sha256": "ce198c7778b357ff4064b5a6eca99e7d5dd6da65f73129a5795f70966d0e350a",
-  "notes": "Pasek połączenia z soundbarem i ponowne łączenie"
+  "versionCode": 7,
+  "versionName": "0.7",
+  "url": "soundbar-0.7.apk",
+  "sha256": "2ea3c44b8d5e4c34c7c9911b716fffdc2ceee9f3d6908638f79ee02f3a755f75",
+  "notes": "Przycisk Noc i rodzaj dźwięku na ekranie Pilot"
 }
