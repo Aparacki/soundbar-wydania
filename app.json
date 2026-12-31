@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2",
-  "url": "soundbar-0.2.apk",
-  "sha256": "ddeda609c9dd5aa1fa4117447715b40c6babf723eec5b1c39ddaf7cd3155c658",
-  "notes": "Pierwsza wersja: pilot, presety i dziennik"
+  "versionCode": 3,
+  "versionName": "0.3",
+  "url": "soundbar-0.3.apk",
+  "sha256": "b9eaf02475b10ed4d5acc15523b70b10ee32e4c511201f2cd3566c124e3115f1",
+  "notes": "Widać, który preset jest włączony, także po drobnej zmianie"
 }
