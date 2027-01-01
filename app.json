@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "0.24",
-  "url": "soundbar-0.24.apk",
-  "sha256": "e294295a55aa61ba5af09848488f015b914dce2863fb4d44d4bc97f1e47d1751",
-  "notes": "Pilot: wszystkie presety obrazu i dźwięku od razu w wierszach, wybrany podświetlony"
+  "versionCode": 25,
+  "versionName": "0.25",
+  "url": "soundbar-0.25.apk",
+  "sha256": "41932e16dfb7d7bb1ce60e01becff195e0b160be7c6bec9e48a1a9aa2dbb4387",
+  "notes": "Preset 3D można włączyć ręcznie także wtedy, gdy soundbar nie zgłasza surround"
 }
