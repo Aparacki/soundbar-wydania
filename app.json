@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8",
-  "url": "soundbar-0.8.apk",
-  "sha256": "0340f49d7e508ab7d1f76095b91f1780e822cfdb2da5e25a8c54e66ede9877d2",
-  "notes": "Kombinacje pilota na kompresję w Opcjach"
+  "versionCode": 9,
+  "versionName": "0.9",
+  "url": "soundbar-0.9.apk",
+  "sha256": "279c459655ce51540e7a4235d5f3284076073f89a7db124d42cc1602f73d2fdc",
+  "notes": "Przycisk informacji na pilocie: wejście, sygnał i kombinacje kompresji"
 }
