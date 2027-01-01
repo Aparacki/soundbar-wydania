@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "0.21",
-  "url": "soundbar-0.21.apk",
-  "sha256": "511de2be6b87bb94479a72ec563f1d3b06bb09852ae9aa58501b237f353b15ca",
-  "notes": "Nowy Pilot z kartami Dźwięk i Obraz, przełączniki Noc i Oszczędzanie. Presety wspólne dla telefonów (z wariantem nocnym), presety obrazu i osobny automat obrazu (domyślnie wyłączony)."
+  "versionCode": 22,
+  "versionName": "0.22",
+  "url": "soundbar-0.22.apk",
+  "sha256": "df926e5ff5f8370ac90e18a8e06d49c0dafd2210f673a0a3923d180ee9c69e14",
+  "notes": "Opcje → Kopie presetów: serwer zapisuje kopię przed każdą zmianą i można ją przywrócić."
 }
