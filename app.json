@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "0.20",
-  "url": "soundbar-0.20.apk",
-  "sha256": "3d311264202dd554d199ca0df7b276de940d71644c83e3148671beb65f6c527b",
-  "notes": "Cztery zakładki: Pilot, Dźwięk, Obraz i Opcje, przełączane przesunięciem palca. W Obrazie opis płynności ruchu (TruMotion)."
+  "versionCode": 21,
+  "versionName": "0.21",
+  "url": "soundbar-0.21.apk",
+  "sha256": "511de2be6b87bb94479a72ec563f1d3b06bb09852ae9aa58501b237f353b15ca",
+  "notes": "Nowy Pilot z kartami Dźwięk i Obraz, przełączniki Noc i Oszczędzanie. Presety wspólne dla telefonów (z wariantem nocnym), presety obrazu i osobny automat obrazu (domyślnie wyłączony)."
 }
