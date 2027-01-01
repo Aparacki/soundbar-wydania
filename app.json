@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "0.10",
-  "url": "soundbar-0.10.apk",
-  "sha256": "feb05911decd58d97ef799bfafb845eed3e6e02cf8a0bb92136fe36db4476065",
-  "notes": "Wyjaśnienie sygnału pod przyciskiem informacji, wejście nazwane Telewizor"
+  "versionCode": 11,
+  "versionName": "0.11",
+  "url": "soundbar-0.11.apk",
+  "sha256": "bc960e4541783e6b2596fa74f193f08063f03b3a76cea335812a20a934e1ae04",
+  "notes": "Podpowiedź na górze pilota, gdy leci dźwięk kinowy i warto włączyć 3D"
 }
