@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "url": "soundbar-0.9.apk",
-  "sha256": "279c459655ce51540e7a4235d5f3284076073f89a7db124d42cc1602f73d2fdc",
-  "notes": "Przycisk informacji na pilocie: wejście, sygnał i kombinacje kompresji"
+  "versionCode": 10,
+  "versionName": "0.10",
+  "url": "soundbar-0.10.apk",
+  "sha256": "feb05911decd58d97ef799bfafb845eed3e6e02cf8a0bb92136fe36db4476065",
+  "notes": "Wyjaśnienie sygnału pod przyciskiem informacji, wejście nazwane Telewizor"
 }
