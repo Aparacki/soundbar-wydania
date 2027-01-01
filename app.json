@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "0.15",
-  "url": "soundbar-0.15.apk",
-  "sha256": "8b813a70483615040871acd1ca69ebbbabfa28b5b3a9751aba43661cecc0fe64",
-  "notes": "Bez podpowiedzi 3D przy YouTube i muzyce"
+  "versionCode": 16,
+  "versionName": "0.16",
+  "url": "soundbar-0.16.apk",
+  "sha256": "05338d09e58037a8cb6ab874e0b1455f9cb63094f8e55e550a17813b76f0b56a",
+  "notes": "Ochrona przed przypadkowym bardzo głośnym ustawieniem suwakiem"
 }
