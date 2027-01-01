@@ -1,7 +1,7 @@
 {
-  "versionCode": 22,
-  "versionName": "0.22",
-  "url": "soundbar-0.22.apk",
-  "sha256": "df926e5ff5f8370ac90e18a8e06d49c0dafd2210f673a0a3923d180ee9c69e14",
-  "notes": "Opcje → Kopie presetów: serwer zapisuje kopię przed każdą zmianą i można ją przywrócić."
+  "versionCode": 23,
+  "versionName": "0.23",
+  "url": "soundbar-0.23.apk",
+  "sha256": "34f8e52a19b6fd6db2f50040d04d720bc90b08a766f5ca1baf38159eb8b9e3bc",
+  "notes": "Nowy Pilot: główne presety (obraz + dźwięk) ze zmianą na teraz, przypięta głośność, zakładki Presety i Sterowanie, opcjonalny dymek na TV."
 }
