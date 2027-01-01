@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11",
-  "url": "soundbar-0.11.apk",
-  "sha256": "bc960e4541783e6b2596fa74f193f08063f03b3a76cea335812a20a934e1ae04",
-  "notes": "Podpowiedź na górze pilota, gdy leci dźwięk kinowy i warto włączyć 3D"
+  "versionCode": 12,
+  "versionName": "0.12",
+  "url": "soundbar-0.12.apk",
+  "sha256": "eb2d8454c5ef1aaca2dda41cbadbd2f56f647fff2c40c2a61f6fa33b8d06fefd",
+  "notes": "Automat dźwięku według aplikacji na telewizorze i strona „Obraz TV”"
 }
