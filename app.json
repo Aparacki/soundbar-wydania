@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "0.18",
-  "url": "soundbar-0.18.apk",
-  "sha256": "27ca610e6415b9f1d073fa3ec67a50c3f730ca8689761bc620b4e57d63d03e1d",
-  "notes": "Poprawne nazwy trybów Dolby Vision: Filmmaker i Kino"
+  "versionCode": 19,
+  "versionName": "0.19",
+  "url": "soundbar-0.19.apk",
+  "sha256": "e8019a5d2ded352d96f1a6f183e2d00d1b0f3972c97cd15f6825be5c414794e9",
+  "notes": "Równe wiersze na stronie „Obraz TV”"
 }
