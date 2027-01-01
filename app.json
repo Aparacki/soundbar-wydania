@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "0.17",
-  "url": "soundbar-0.17.apk",
-  "sha256": "cb9af7a160ebdfb575c1269866a655d5850823e8fff5a1c57ad930a711d7b225",
-  "notes": "Przycisk „Głośniej”"
+  "versionCode": 18,
+  "versionName": "0.18",
+  "url": "soundbar-0.18.apk",
+  "sha256": "27ca610e6415b9f1d073fa3ec67a50c3f730ca8689761bc620b4e57d63d03e1d",
+  "notes": "Poprawne nazwy trybów Dolby Vision: Filmmaker i Kino"
 }
