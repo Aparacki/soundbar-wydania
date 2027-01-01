@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "0.23",
-  "url": "soundbar-0.23.apk",
-  "sha256": "34f8e52a19b6fd6db2f50040d04d720bc90b08a766f5ca1baf38159eb8b9e3bc",
-  "notes": "Nowy Pilot: główne presety (obraz + dźwięk) ze zmianą na teraz, przypięta głośność, zakładki Presety i Sterowanie, opcjonalny dymek na TV."
+  "versionCode": 24,
+  "versionName": "0.24",
+  "url": "soundbar-0.24.apk",
+  "sha256": "e294295a55aa61ba5af09848488f015b914dce2863fb4d44d4bc97f1e47d1751",
+  "notes": "Pilot: wszystkie presety obrazu i dźwięku od razu w wierszach, wybrany podświetlony"
 }
