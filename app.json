@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "0.27",
-  "url": "soundbar-0.27.apk",
-  "sha256": "f051ee32c356657071630b6c5fd89ceabd3bad4630d5a28d4dcacc6ab17c8f86",
-  "notes": "Netflix domyślnie bez 3D; 3D włączasz ręcznie, gdy tytuł ma 5.1"
+  "versionCode": 28,
+  "versionName": "0.28",
+  "url": "soundbar-0.28.apk",
+  "sha256": "bcb1d586bf92ba70d1b94ae41d1d03fc077b08b4721fd0631a63da32371fbfa9",
+  "notes": "Nie da się już zapisać dwóch presetów o tej samej nazwie"
 }
