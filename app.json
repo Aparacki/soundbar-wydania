@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "0.13",
-  "url": "soundbar-0.13.apk",
-  "sha256": "49447216ca28884a2452de8365e00a7fa2ed70e13a1c6459f7e3b454a069f385",
-  "notes": "Wszystkie ustawienia obrazu TV do edycji, zmiany po „Zastosuj”"
+  "versionCode": 14,
+  "versionName": "0.14",
+  "url": "soundbar-0.14.apk",
+  "sha256": "34521027ab227a23585158a4324cd14de349675f9706c38e6ce35cd0617a3f1c",
+  "notes": "Powód, dla którego automat nic nie robi, i dziennik serwera"
 }
