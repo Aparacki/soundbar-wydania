@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "0.28",
-  "url": "soundbar-0.28.apk",
-  "sha256": "bcb1d586bf92ba70d1b94ae41d1d03fc077b08b4721fd0631a63da32371fbfa9",
-  "notes": "Nie da się już zapisać dwóch presetów o tej samej nazwie"
+  "versionCode": 29,
+  "versionName": "0.29",
+  "url": "soundbar-0.29.apk",
+  "sha256": "d21bc4d9f83a91993b0b716230b9c80fe70c2c8d1d6966862eb2e5cd18dd378d",
+  "notes": "Jasność na pilocie: 100%, 50%, 0% (światło OLED, wraca po wyłączeniu TV)"
 }
