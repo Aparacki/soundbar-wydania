@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "0.31",
-  "url": "soundbar-0.31.apk",
-  "sha256": "b4a609aed68b5a47693cf1152a0d1314044bf02e824d71a4b90c25f245aaf6b5",
-  "notes": "Gamma nazwana jak w menu telewizora: 1.9, 2.2, 2.4, BT.1886"
+  "versionCode": 32,
+  "versionName": "0.32",
+  "url": "soundbar-0.32.apk",
+  "sha256": "fb133cc1dc9a57e0ae204a5d55880bc0dad74e36638d22668721339170897663",
+  "notes": "W presecie głównym wybierasz, które presety obrazu i dźwięku widać na pilocie"
 }
