@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "0.34",
-  "url": "soundbar-0.34.apk",
-  "sha256": "8d7c3dd83952f2faf3d1eda1a63859d74b948ed32632680a7c8886dc4556bdd2",
-  "notes": "Pilot na ekranie blokady (włącz w Opcjach: Pokazuj kartę), przycisk Ekran obok Eko, komunikat o zawieszonym soundbarze, nowa ikona"
+  "versionCode": 35,
+  "versionName": "0.35",
+  "url": "soundbar-0.35.apk",
+  "sha256": "19e6fde50fed34f1260130ecc6129bb7ce8c3ad958b0a35e27ddaed81d7f3d14",
+  "notes": "Jasność także 75 i 25, pilot znika poza domem i może sam wracać (Opcje: Samoczynny powrót w domu)"
 }
