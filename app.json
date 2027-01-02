@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "0.30",
-  "url": "soundbar-0.30.apk",
-  "sha256": "c1fd1f7e9ae5304945c915febefe9eecf16123ef539b4b318b5dd46b6afb6cbd",
-  "notes": "Nowe opisy obrazu i ściąga, Ciszej obok Głośniej, ponowne sprawdzanie aktualizacji, więcej odstępów na pilocie"
+  "versionCode": 31,
+  "versionName": "0.31",
+  "url": "soundbar-0.31.apk",
+  "sha256": "b4a609aed68b5a47693cf1152a0d1314044bf02e824d71a4b90c25f245aaf6b5",
+  "notes": "Gamma nazwana jak w menu telewizora: 1.9, 2.2, 2.4, BT.1886"
 }
