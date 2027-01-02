@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "0.29",
-  "url": "soundbar-0.29.apk",
-  "sha256": "d21bc4d9f83a91993b0b716230b9c80fe70c2c8d1d6966862eb2e5cd18dd378d",
-  "notes": "Jasność na pilocie: 100%, 50%, 0% (światło OLED, wraca po wyłączeniu TV)"
+  "versionCode": 30,
+  "versionName": "0.30",
+  "url": "soundbar-0.30.apk",
+  "sha256": "c1fd1f7e9ae5304945c915febefe9eecf16123ef539b4b318b5dd46b6afb6cbd",
+  "notes": "Nowe opisy obrazu i ściąga, Ciszej obok Głośniej, ponowne sprawdzanie aktualizacji, więcej odstępów na pilocie"
 }
