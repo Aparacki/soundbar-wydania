@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "0.33",
-  "url": "soundbar-0.33.apk",
-  "sha256": "55357362f2c942bea1fb90032eb2f4ff2cf8d80c5cfec774f7c5b1183c8ad041",
-  "notes": "Wybór stylu i koloru w Opcjach: Etykieta, Sorbet, Seans, Kreska, Mgła. Interfejs przeniesiony na wspólne komponenty."
+  "versionCode": 34,
+  "versionName": "0.34",
+  "url": "soundbar-0.34.apk",
+  "sha256": "8d7c3dd83952f2faf3d1eda1a63859d74b948ed32632680a7c8886dc4556bdd2",
+  "notes": "Pilot na ekranie blokady (włącz w Opcjach: Pokazuj kartę), przycisk Ekran obok Eko, komunikat o zawieszonym soundbarze, nowa ikona"
 }
